@@ -65,8 +65,9 @@ $('#hamburger').addEventListener('click', () => {
 
 /* Agenda trigger buttons */
 ['btnAgendaNav','btnAgendaHero','btnAgendaNosotros','btnAgendaMem',
- 'btnAgendaContacto','btnSvcGym','btnSvcPilates','btnSvcSpa',
- 'btnSvcCabello','btnSvcUnas','btnPlanBasica','btnPlanPremium','btnPlanVip']
+ 'btnAgendaContacto','btnSvcPilates','btnSvcYoga','btnSvcZumba',
+ 'btnSvcPT','btnSvcSpa','btnSvcSauna','btnSvcCabello','btnSvcUnas',
+ 'btnSvcNutri','btnPlanBasica','btnPlanPremium','btnPlanVip']
   .forEach(id => document.getElementById(id)?.addEventListener('click', openCalendar));
 
 /* ════════════════════════════════════════
@@ -293,10 +294,18 @@ updateCartUI();
    CALENDAR / BOOKING
 ════════════════════════════════════════ */
 const SERVICES_LIST = [
-  'Visita Gratuita (Tour)', 'Gym - Clase Grupal', 'Pilates Reformer',
-  'Pilates Mat', 'Masaje Relajante', 'Masaje Terapéutico', 'Facial Premium',
-  'Tratamiento Corporal', 'Corte de Cabello', 'Color / Balayage',
-  'Tratamiento Capilar', 'Manicure', 'Pedicure', 'Nail Art', 'Uñas Gel/Acrílico'
+  'Visita Gratuita (Tour)',
+  'Pilates Reformer', 'Pilates Mat',
+  'Yoga - Clase Grupal', 'Yoga Privado',
+  'Zumba', 'Zumba Toning',
+  'Personal Training (sesión individual)', 'Personal Training (duo)',
+  'Masaje Relajante', 'Masaje Terapéutico', 'Masaje de Piedras Calientes',
+  'Facial Premium', 'Tratamiento Corporal',
+  'Sauna', 'Infrared Sauna (cabina privada)',
+  'Nail Salon - Manicure', 'Nail Salon - Pedicure', 'Nail Art', 'Uñas Gel/Polygel',
+  'Hair - Lavado y Secado', 'Hair - Peinado Especial',
+  'Consulta Nutrición', 'Nutrición Coaching (seguimiento)',
+  'Childcare'
 ];
 const MORNING   = ['7:00am','8:00am','9:00am','10:00am','11:00am'];
 const AFTERNOON = ['12:00pm','1:00pm','2:00pm','3:00pm','4:00pm','5:00pm'];
