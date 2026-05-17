@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ALMA — Un espacio exclusivo para mujeres donde el bienestar, la belleza y el crecimiento personal se encuentran. Miami, Florida.">
+  <title>ALMA | Cuerpo · Mente · Alma — Miami, Florida</title>
+  <link rel="shortcut icon" href="img/logoSinFondo.png" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ════════════════════════════════════
+     NAVBAR
+════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+
+    <a href="#inicio" class="logo" data-page="inicio">
+      <img src="img/logoSinFondo.png" alt="ALMA Logo" class="logo-img">
+      <div class="logo-text">
+        <span class="logo-name">ALMA</span>
+        <span class="logo-sub">CUERPO · MENTE · ALMA</span>
+      </div>
+    </a>
+
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#inicio"     class="nav-link active" data-page="inicio">INICIO</a></li>
+      <li><a href="#nosotros"   class="nav-link" data-page="nosotros">NOSOTROS</a></li>
+      <li><a href="#servicios"  class="nav-link" data-page="servicios">SERVICIOS</a></li>
+      <li><a href="#tienda"     class="nav-link" data-page="tienda">TIENDA</a></li>
+      <li><a href="#membresias" class="nav-link" data-page="membresias">MEMBRESÍAS</a></li>
+      <li><a href="#contacto"   class="nav-link" data-page="contacto">CONTACTO</a></li>
+    </ul>
+
+    <div style="display:flex;align-items:center;gap:.8rem;flex-shrink:0;">
+      <button class="cart-btn" id="cartBtn" title="Carrito">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+          <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/>
+        </svg>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <button class="btn-agenda-nav" id="btnAgendaNav">
+        <span class="label">AGENDA TU VISITA</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <rect x="3" y="4" width="18" height="18" rx="2"/>
+          <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
+          <line x1="3" y1="10" x2="21" y2="10"/>
+        </svg>
+      </button>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════
+     PÁGINAS
+════════════════════════════════════ -->
+<div id="app-pages">
+
+<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  INICIO  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
+<div class="page" id="page-inicio">
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="img/RecepcionConLogoyMujerHaciendoYoga.jpg"
+           alt="ALMA Wellness Center — Miami, Florida" loading="eager">
+    </div>
+    <div class="hero-gradient"></div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">CUERPO · MENTE · ALMA</span>
+      <h1 class="hero-headline">
+        <span class="bold-line">TU LUGAR.</span>
+        <span class="bold-line">TU MOMENTO.</span>
+        <span class="script-line">Tu esencia.</span>
+      </h1>
+      <p class="hero-sub">Un espacio exclusivo para mujeres donde el bienestar, la belleza y el crecimiento personal se encuentran.</p>
+      <div class="hero-actions">
+        <button class="btn-primary btn-hero" id="btnAgendaHero">
+          AGENDA TU VISITA
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="18" rx="2"/>
+            <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
+            <line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+        </button>
+        <a href="#servicios" class="btn-outline btn-hero-ghost" data-page="servicios">VER SERVICIOS</a>
+      </div>
+      <div class="hero-location">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+        </svg>
+        MIAMI, FLORIDA
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES BAR ── -->
+  <section class="services-bar">
+    <div class="svc-bar-title">
+      <span class="line"></span>
+      <span class="dot">◆</span>
+      <span>TODO LO QUE NECESITAS, EN UN SOLO LUGAR</span>
+      <span class="dot">◆</span>
+      <span class="line"></span>
+    </div>
+    <div class="svc-icons">
+
+      <a class="svc-icon" href="#servicios" data-page="servicios">
+        <div class="icon-ring">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.5" stroke-linecap="round">
+            <rect x="5" y="3" width="3" height="18" rx="1"/><rect x="16" y="3" width="3" height="18" rx="1"/>
+            <rect x="1" y="8" width="4" height="8" rx="1"/><rect x="19" y="8" width="4" height="8" rx="1"/>
+            <line x1="8" y1="12" x2="16" y2="12"/>
+          </svg>
+        </div>
+        <span class="svc-icon-label">GYM</span>
+      </a>
+
+      <a class="svc-icon" href="#servicios" data-page="servicios">
+        <div class="icon-ring">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="12" cy="4.5" r="2"/>
+            <path d="M6 11h12M12 6.5v7M10 21l2-7.5 2 7.5"/>
+          </svg>
+        </div>
+        <span class="svc-icon-label">PILATES</span>
+      </a>
+
+      <a class="svc-icon" href="#servicios" data-page="servicios">
+        <div class="icon-ring">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.5" stroke-linecap="round">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+        </div>
+        <span class="svc-icon-label">BOUTIQUE</span>
+      </a>
+
+      <a class="svc-icon" href="#servicios" data-page="servicios">
+        <div class="icon-ring">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.5" stroke-linecap="round">
+            <path d="M13 2s-1 3-1 5 1 3 1 3H9s1-1 1-3-1-5-1-5"/>
+            <rect x="8" y="10" width="8" height="12" rx="2"/>
+            <circle cx="12" cy="16" r="1.5" fill="#C4955A"/>
+          </svg>
+        </div>
+        <span class="svc-icon-label">ARREGLO<br>DE UÑAS</span>
+      </a>
+
+      <a class="svc-icon" href="#servicios" data-page="servicios">
+        <div class="icon-ring">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="9" cy="5" r="2.5"/>
+            <path d="M9 7.5C5 9 3.5 13 4.5 17M15 4.5l4 14.5"/>
+            <ellipse cx="9.5" cy="17.5" rx="3" ry="3.5" transform="rotate(-10 9.5 17.5)"/>
+          </svg>
+        </div>
+        <span class="svc-icon-label">ARREGLO<br>DE CABELLO</span>
+      </a>
+
+      <a class="svc-icon" href="#servicios" data-page="servicios">
+        <div class="icon-ring">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.5" stroke-linecap="round">
+            <path d="M12 2C7.5 2 5 6 5 9c0 5 4 8 7 11 3-3 7-6 7-11 0-3-2.5-7-7-7z"/>
+            <path d="M12 6v6M9.5 9h5"/>
+          </svg>
+        </div>
+        <span class="svc-icon-label">SPA</span>
+      </a>
+
+      <a class="svc-icon" href="#tienda" data-page="tienda">
+        <div class="icon-ring">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/>
+          </svg>
+        </div>
+        <span class="svc-icon-label">PRODUCTOS,<br>ARTÍCULOS Y<br>ACCESORIOS</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ── ABOUT PREVIEW ── -->
+  <section class="about-preview">
+    <div class="about-text-col">
+      <span class="section-label">Sobre Nosotras</span>
+      <h2 class="section-title-lg">SOMOS ALMA</h2>
+      <div class="gold-line"></div>
+      <p>Más que un espacio, somos una comunidad diseñada para que te reconectes contigo misma, cuides tu cuerpo, inspires tu mente y nutras tu alma.</p>
+      <a href="#nosotros" class="btn-outline" data-page="nosotros">CONOCE MÁS SOBRE NOSOTRAS</a>
+    </div>
+    <div class="carousel-wrap">
+      <button class="carousel-arrow prev" data-carousel="about">&#8249;</button>
+      <div class="carousel-track" id="aboutTrack">
+        <div class="carousel-slide">
+          <img src="img/MujerconRopaGimnasioHaciendoPilatesConPelotaGrande.jpeg"
+               alt="Pilates en ALMA" loading="lazy">
+        </div>
+        <div class="carousel-slide">
+          <img src="img/MujerHaciendoYogaConpelotaGigante.jpeg"
+               alt="Yoga en ALMA" loading="lazy">
+        </div>
+        <div class="carousel-slide">
+          <img src="img/MujerconRopaGimnasioInclinadaHaciaElFrenteConUnaMancuerna.jpeg"
+               alt="Gym en ALMA" loading="lazy">
+        </div>
+        <div class="carousel-slide">
+          <img src="img/MujerconRopaGimnasioMirandoHaciaAbajoPechoParaArriba.jpeg"
+               alt="Ejercicio en ALMA" loading="lazy">
+        </div>
+        <div class="carousel-slide">
+          <img src="img/MujerconRopaGimnasioSonriendo.jpeg"
+               alt="Comunidad ALMA" loading="lazy">
+        </div>
+      </div>
+      <button class="carousel-arrow next" data-carousel="about">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- ── VIDEO SECTION ── -->
+  <section class="video-section" id="videoSection">
+    <video id="mainVideo" autoplay muted loop playsinline
+           src="img/VideoPromocionalAlmaConMujerEjercitandoEnElBosque.mp4"></video>
+    <div class="video-overlay">
+      <span class="section-label">Conoce ALMA</span>
+      <h2 class="video-title">
+        Vive tu mejor versión
+        <span class="script">cada día.</span>
+      </h2>
+      <div class="video-tabs">
+        <button class="video-tab active" data-video="img/VideoPromocionalAlmaConMujerEjercitandoEnElBosque.mp4">Video 1</button>
+        <button class="video-tab" data-video="img/VideoPromocionalAlmaConMujerLuchadora.mp4">Video 2</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MEMBERSHIPS PREVIEW ── -->
+  <section class="mem-preview">
+    <div class="mem-img-col">
+      <img src="img/MujerconRopaGimnasiodeEspaldas.jpeg"
+           alt="Miembra ALMA" loading="lazy">
+    </div>
+    <div class="mem-content-col">
+      <span class="section-label">Planes</span>
+      <h2 class="section-title-lg">MEMBRESÍAS</h2>
+      <span class="script-sub">que se adaptan a ti</span>
+      <p>Elige el plan perfecto para ti y comienza tu transformación hoy.</p>
+      <a href="#membresias" class="btn-outline" data-page="membresias"
+         style="display:inline-flex;margin-bottom:1.5rem;">VER PLANES</a>
+      <div class="mem-cards">
+        <div class="mem-card">
+          <h3>BÁSICA</h3>
+          <p>Acceso a áreas seleccionadas.</p>
+          <div class="mem-divider">◆</div>
+          <div class="mem-price">
+            <span class="from">DESDE</span>
+            <span class="amount">$79</span>
+            <span class="period">/MES</span>
+          </div>
+        </div>
+        <div class="mem-card featured">
+          <div class="mem-badge">MÁS ELEGIDO</div>
+          <h3>PREMIUM</h3>
+          <p>Acceso ilimitado a todas las áreas.</p>
+          <div class="mem-divider">◆</div>
+          <div class="mem-price">
+            <span class="from">DESDE</span>
+            <span class="amount">$129</span>
+            <span class="period">/MES</span>
+          </div>
+        </div>
+        <div class="mem-card">
+          <h3>VIP</h3>
+          <p>Experiencia completa con beneficios exclusivos.</p>
+          <div class="mem-divider">◆</div>
+          <div class="mem-price">
+            <span class="from">DESDE</span>
+            <span class="amount">$199</span>
+            <span class="period">/MES</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STORE PREVIEW ── -->
+  <section class="store-preview">
+    <div class="store-text-col">
+      <span class="section-label">Nuestra Tienda</span>
+      <h2 class="section-title-lg">TIENDA ALMA</h2>
+      <span class="script-sub">Productos que te acompañan</span>
+      <p>Descubre nuestra selección de productos, artículos y accesorios pensados para tu bienestar y belleza.</p>
+      <a href="#tienda" class="btn-outline" data-page="tienda">IR A LA TIENDA</a>
+    </div>
+    <div class="store-carousel-col">
+      <button class="carousel-arrow prev" data-carousel="store">&#8249;</button>
+      <div class="store-track" id="storeTrack">
+        <div class="store-slide">
+          <div class="product-thumb">
+            <div class="product-ph">
+              <span style="font-size:2rem;opacity:.4">🛍</span>
+              <span>Bolso Deportivo ALMA</span>
+              <span style="color:var(--gold);font-weight:700">$89</span>
+            </div>
+          </div>
+        </div>
+        <div class="store-slide">
+          <div class="product-thumb">
+            <div class="product-ph">
+              <span style="font-size:2rem;opacity:.4">🕯</span>
+              <span>Vela Aromática ALMA</span>
+              <span style="color:var(--gold);font-weight:700">$38</span>
+            </div>
+          </div>
+        </div>
+        <div class="store-slide">
+          <div class="product-thumb">
+            <div class="product-ph">
+              <span style="font-size:2rem;opacity:.4">💧</span>
+              <span>Termo ALMA 32oz</span>
+              <span style="color:var(--gold);font-weight:700">$45</span>
+            </div>
+          </div>
+        </div>
+        <div class="store-slide">
+          <div class="product-thumb">
+            <div class="product-ph">
+              <span style="font-size:2rem;opacity:.4">🧘</span>
+              <span>Mat de Yoga Premium</span>
+              <span style="color:var(--gold);font-weight:700">$68</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-arrow next" data-carousel="store">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- ── FEATURE BAR ── -->
+  <section class="feature-bar">
+    <div class="feature-item">
+      <div class="feature-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+          <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/>
+        </svg>
+      </div>
+      <h3>EXCLUSIVO<br>PARA MUJERES</h3>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+          <path d="M12 2C7.5 2 5 6 5 9c0 5 4 8 7 11 3-3 7-6 7-11 0-3-2.5-7-7-7z"/>
+          <path d="M12 6v6M9.5 9h5"/>
+        </svg>
+      </div>
+      <h3>BIENESTAR<br>INTEGRAL</h3>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+          <path d="M12 2l2 6.2h6.5l-5.2 3.8 2 6.2L12 14.3l-5.3 3.9 2-6.2L3.5 8.2H10z"/>
+          <line x1="12" y1="18" x2="12" y2="22"/>
+          <line x1="9" y1="22" x2="15" y2="22"/>
+        </svg>
+      </div>
+      <h3>BELLEZA<br>Y CONFIANZA</h3>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+          <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+        </svg>
+      </div>
+      <h3>CONECTA CONTIGO<br>SÉ TU MEJOR VERSIÓN</h3>
+    </div>
+  </section>
+
+</div><!-- /page-inicio -->
+
+<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  NOSOTROS  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
+<div class="page hidden" id="page-nosotros">
+
+  <div class="page-hero">
+    <div class="page-hero-bg">
+      <img src="img/heroNosotros.png" alt="Comunidad ALMA">
+    </div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <span class="page-hero-eyebrow">Nuestra Historia</span>
+      <h1 class="page-hero-title">SOMOS ALMA</h1>
+      <p class="page-hero-desc">Más que un espacio, somos una comunidad</p>
+    </div>
+  </div>
+
+  <div class="container section-pad">
+
+    <div class="two-col">
+      <div>
+        <h2 class="section-title">NUESTRA MISIÓN</h2>
+        <div class="gold-line"></div>
+        <p>Ser el espacio de transformación integral para la mujer moderna en Miami. Ofrecemos un ambiente exclusivo, seguro y empoderador donde cada mujer puede alcanzar su mejor versión a través del bienestar físico, mental y espiritual.</p>
+      </div>
+      <div>
+        <h2 class="section-title">NUESTRA VISIÓN</h2>
+        <div class="gold-line"></div>
+        <p>Convertirnos en el referente de bienestar femenino en el sur de Florida, inspirando a mujeres de todas las edades y orígenes a invertir en sí mismas, construyendo una comunidad de mujeres fuertes, saludables y conectadas.</p>
+      </div>
+    </div>
+
+    <div class="story-grid">
+      <div class="story-img">
+        <img src="img/MujerconRopaGimnasioSentadaSinMirarLaCamra.jpeg" alt="Historia ALMA">
+      </div>
+      <div class="story-text">
+        <h2 class="section-title">NUESTRA HISTORIA</h2>
+        <div class="gold-line"></div>
+        <p>ALMA nació en 2020 de la visión de dos mujeres apasionadas por el bienestar femenino: Ana Rodríguez y María Castillo. Tras años en la industria del fitness y el spa, decidieron crear algo diferente — un espacio donde la mujer moderna pudiera encontrar todo lo que necesita para sentirse completa.</p>
+        <p>Lo que comenzó como un pequeño estudio en Brickell se convirtió rápidamente en el destino favorito de las mujeres de Miami. Hoy, ALMA es una comunidad vibrante de más de 2,000 miembras activas.</p>
+        <p>Nuestro nombre lo dice todo: <strong>cuidamos tu cuerpo, inspiramos tu mente y nutrimos tu alma.</strong></p>
+      </div>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-item"><div class="stat-num">2,000+</div><div class="stat-lbl">Miembras Activas</div></div>
+      <div class="stat-item"><div class="stat-num">5+</div><div class="stat-lbl">Años de Experiencia</div></div>
+      <div class="stat-item"><div class="stat-num">7</div><div class="stat-lbl">Servicios Especializados</div></div>
+      <div class="stat-item"><div class="stat-num">50+</div><div class="stat-lbl">Profesionales de Elite</div></div>
+    </div>
+
+    <h2 class="section-title" style="text-align:center;">NUESTROS VALORES</h2>
+    <div class="gold-line gold-line-c"></div>
+    <div class="values-grid">
+      <div class="value-card"><div class="value-icon">✦</div><h3>EXCLUSIVIDAD</h3><p>Un ambiente reservado solo para mujeres donde te sientes libre y segura de ser tú misma.</p></div>
+      <div class="value-card"><div class="value-icon">✦</div><h3>BIENESTAR INTEGRAL</h3><p>Atendemos cuerpo, mente y alma con servicios complementarios que trabajan en armonía.</p></div>
+      <div class="value-card"><div class="value-icon">✦</div><h3>EXCELENCIA</h3><p>Profesionales certificados y equipamiento de última generación para los mejores resultados.</p></div>
+      <div class="value-card"><div class="value-icon">✦</div><h3>COMUNIDAD</h3><p>Más que un club, somos una familia de mujeres que se apoyan, inspiran y crecen juntas.</p></div>
+    </div>
+
+    <h2 class="section-title" style="text-align:center;margin-top:4rem;">NUESTRO EQUIPO</h2>
+    <div class="gold-line gold-line-c"></div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-photo"><img src="img/MujerconRopaGimnasioSonriendoPosandoCintura.jpeg" alt="Ana Rodríguez"></div>
+        <h3>Ana Rodríguez</h3>
+        <span class="team-role">Co-Fundadora &amp; Directora General</span>
+        <p class="team-bio">Especialista en wellness con 15 años de experiencia en el sector fitness y bienestar femenino.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="img/MujerconRopaGimnasioSentada.jpeg" alt="María Castillo"></div>
+        <h3>María Castillo</h3>
+        <span class="team-role">Co-Fundadora &amp; Directora de Operaciones</span>
+        <p class="team-bio">Experta en gestión de spas y servicios de belleza premium con más de 20 años en la industria.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="img/MujerconRopaGimnasioHaciendoPilatesConPelotaGrande2.jpeg" alt="Valentina Cruz"></div>
+        <h3>Valentina Cruz</h3>
+        <span class="team-role">Head Coach &amp; Pilates Master</span>
+        <p class="team-bio">Certificada en Pilates Reformer, entrenamiento funcional y yoga. Experta en transformación física femenina.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="img/RostrodeMujerRecortadoEnPerfilDerecho.jpeg" alt="Isabella Moreno"></div>
+        <h3>Isabella Moreno</h3>
+        <span class="team-role">Directora de Spa &amp; Bienestar</span>
+        <p class="team-bio">Especialista en tratamientos corporales y faciales, certificaciones internacionales en aromaterapia.</p>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:4rem;padding:3rem;background:var(--gold-pale);border-radius:14px;">
+      <span class="section-label">¿Lista para empezar?</span>
+      <h2 class="section-title" style="text-align:center;margin-bottom:1rem;">Únete a la comunidad ALMA</h2>
+      <button class="btn-primary" id="btnAgendaNosotros">AGENDA TU VISITA GRATUITA</button>
+    </div>
+  </div>
+</div><!-- /page-nosotros -->
+
+<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  SERVICIOS  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
+<div class="page hidden" id="page-servicios">
+
+  <div class="page-hero">
+    <div class="page-hero-bg">
+      <img src="img/heroServicios.png" alt="Servicios ALMA">
+    </div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <span class="page-hero-eyebrow">Todo en un solo lugar</span>
+      <h1 class="page-hero-title">NUESTROS SERVICIOS</h1>
+      <p class="page-hero-desc">Diseñados para tu bienestar completo</p>
+    </div>
+  </div>
+
+  <div class="container section-pad" style="display:flex;flex-direction:column;gap:1.8rem;">
+
+    <!-- GYM -->
+    <div class="svc-block">
+      <div class="svc-block-img">
+        <img src="img/MujerconRopaGimnasioInclinadaHaciaElFrenteConUnaMancuerna.jpeg" alt="Gym ALMA">
+        <div class="svc-icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.6" stroke-linecap="round">
+            <rect x="5" y="3" width="3" height="18" rx="1"/><rect x="16" y="3" width="3" height="18" rx="1"/>
+            <rect x="1" y="8" width="4" height="8" rx="1"/><rect x="19" y="8" width="4" height="8" rx="1"/>
+            <line x1="8" y1="12" x2="16" y2="12"/>
+          </svg>
+        </div>
+      </div>
+      <div class="svc-info">
+        <h2>GYM</h2><div class="gold-line"></div>
+        <p>Equipado con la más avanzada tecnología en fitness, nuestro gimnasio está diseñado exclusivamente para la mujer moderna. Máquinas cardiovasculares, área de pesas, zona funcional y mucho más.</p>
+        <ul class="svc-features">
+          <li>Equipamiento cardiovascular Technogym de última generación</li>
+          <li>Zona de pesas y entrenamiento funcional</li>
+          <li>Área de estiramiento y relajación con mat</li>
+          <li>Clases grupales incluidas con membresía Premium y VIP</li>
+          <li>Entrenamiento personalizado disponible</li>
+          <li>Vestuarios de lujo con amenities premium</li>
+        </ul>
+        <div class="svc-schedule"><strong>Horario:</strong> Lun–Vie 5:30am–10pm &nbsp;|&nbsp; Sáb–Dom 6am–8pm</div>
+        <button class="btn-primary btn-sm" id="btnSvcGym">AGENDA UNA VISITA</button>
+      </div>
+    </div>
+
+    <!-- PILATES -->
+    <div class="svc-block reverse">
+      <div class="svc-block-img">
+        <img src="img/MujerconRopaGimnasioHaciendoPilatesConPelotaGrande.jpeg" alt="Pilates ALMA">
+        <div class="svc-icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.6" stroke-linecap="round">
+            <circle cx="12" cy="4.5" r="2"/><path d="M6 11h12M12 6.5v7M10 21l2-7.5 2 7.5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="svc-info">
+        <h2>PILATES</h2><div class="gold-line"></div>
+        <p>Nuestro estudio combina la metodología clásica con técnicas modernas para fortalecer, tonificar y elongar tu cuerpo. Contamos con Reformers, Cadillac y equipamiento completo.</p>
+        <ul class="svc-features">
+          <li>Clases de Pilates Reformer individual y en grupos pequeños</li>
+          <li>Pilates Mat para todos los niveles</li>
+          <li>Instructoras certificadas internacionalmente (BASI, Stott)</li>
+          <li>Clases pre y postnatal especializadas</li>
+          <li>Sesiones privadas y semi-privadas</li>
+          <li>Grupos reducidos — máximo 6 personas</li>
+        </ul>
+        <div class="svc-schedule"><strong>Horario:</strong> Lun–Sáb 7am–8pm &nbsp;|&nbsp; Dom 8am–2pm</div>
+        <button class="btn-primary btn-sm" id="btnSvcPilates">RESERVA UNA CLASE</button>
+      </div>
+    </div>
+
+    <!-- SPA -->
+    <div class="svc-block">
+      <div class="svc-block-img">
+        <img src="img/MujerconRopaGimnasioMirandoHaciaAbajoPechoParaArriba.jpeg" alt="Spa ALMA">
+        <div class="svc-icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.6" stroke-linecap="round">
+            <path d="M12 2C7.5 2 5 6 5 9c0 5 4 8 7 11 3-3 7-6 7-11 0-3-2.5-7-7-7z"/>
+            <path d="M12 6v6M9.5 9h5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="svc-info">
+        <h2>SPA</h2><div class="gold-line"></div>
+        <p>Sumérgete en una experiencia sensorial completa. Nuestro spa ofrece tratamientos diseñados para relajar, rejuvenecer y revitalizar cuerpo y mente.</p>
+        <ul class="svc-features">
+          <li>Masajes relajantes, terapéuticos y de tejido profundo</li>
+          <li>Faciales anti-aging, hidratantes y personalizados</li>
+          <li>Tratamientos corporales: envolturas, exfoliaciones, fangoterapia</li>
+          <li>Aromaterapia y cristaloterapia</li>
+          <li>Sauna finlandesa y jacuzzi privado</li>
+          <li>Rituales de bienestar completos (2–3 hrs)</li>
+        </ul>
+        <div class="svc-schedule"><strong>Horario:</strong> Lun–Vie 9am–9pm &nbsp;|&nbsp; Sáb–Dom 9am–7pm</div>
+        <button class="btn-primary btn-sm" id="btnSvcSpa">RESERVA TU SESIÓN</button>
+      </div>
+    </div>
+
+    <!-- CABELLO -->
+    <div class="svc-block reverse">
+      <div class="svc-block-img">
+        <img src="img/MujerconRopaGimnasioSosteniendoseElCabello.jpeg" alt="Cabello ALMA">
+        <div class="svc-icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.6" stroke-linecap="round">
+            <circle cx="9" cy="5" r="2.5"/>
+            <path d="M9 7.5C5 9 3.5 13 4.5 17M15 4.5l4 14.5"/>
+            <ellipse cx="9.5" cy="17.5" rx="3" ry="3.5" transform="rotate(-10 9.5 17.5)"/>
+          </svg>
+        </div>
+      </div>
+      <div class="svc-info">
+        <h2>ARREGLO DE CABELLO</h2><div class="gold-line"></div>
+        <p>Nuestro salón de belleza ofrece todos los servicios para que tu cabello esté en su mejor estado. Estilistas especializados con las técnicas más modernas y productos de primera línea.</p>
+        <ul class="svc-features">
+          <li>Corte y estilo personalizados</li>
+          <li>Color, balayage, mechas y técnicas de última tendencia</li>
+          <li>Tratamientos de keratina, nutrición y alisados</li>
+          <li>Peinados para eventos especiales y novias</li>
+          <li>Extensiones de cabello natural</li>
+          <li>Productos Olaplex, Kérastase y Kevin Murphy</li>
+        </ul>
+        <div class="svc-schedule"><strong>Horario:</strong> Mar–Sáb 9am–7pm &nbsp;|&nbsp; Dom 10am–5pm</div>
+        <button class="btn-primary btn-sm" id="btnSvcCabello">AGENDA TU CITA</button>
+      </div>
+    </div>
+
+    <!-- UÑAS -->
+    <div class="svc-block">
+      <div class="svc-block-img">
+        <img src="img/RostrodeMujerRecortadoEnPerfilDerecho.jpeg" alt="Uñas ALMA">
+        <div class="svc-icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.6" stroke-linecap="round">
+            <path d="M13 2s-1 3-1 5 1 3 1 3H9s1-1 1-3-1-5-1-5"/>
+            <rect x="8" y="10" width="8" height="12" rx="2"/>
+          </svg>
+        </div>
+      </div>
+      <div class="svc-info">
+        <h2>ARREGLO DE UÑAS</h2><div class="gold-line"></div>
+        <p>Desde un manicure clásico hasta las técnicas más vanguardistas en nail art. Nuestras especialistas te brindarán un servicio impecable con productos libres de toxinas.</p>
+        <ul class="svc-features">
+          <li>Manicure y pedicure clásico, francés y spa</li>
+          <li>Uñas de gel y acrílico profesional</li>
+          <li>Nail art y diseños personalizados</li>
+          <li>Esmaltado semipermanente (3 semanas de duración)</li>
+          <li>Tratamientos de fortalecimiento y nutrición</li>
+          <li>Pedicure medicinal y relajante</li>
+        </ul>
+        <div class="svc-schedule"><strong>Horario:</strong> Lun–Sáb 9am–8pm &nbsp;|&nbsp; Dom 10am–6pm</div>
+        <button class="btn-primary btn-sm" id="btnSvcUnas">AGENDA TU SERVICIO</button>
+      </div>
+    </div>
+
+    <!-- BOUTIQUE -->
+    <div class="svc-block reverse">
+      <div class="svc-block-img">
+        <img src="img/MujerconRopaGimnasioSonriendoPosandoCintura.jpeg" alt="Boutique ALMA">
+        <div class="svc-icon-badge">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4955A" stroke-width="1.6" stroke-linecap="round">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+        </div>
+      </div>
+      <div class="svc-info">
+        <h2>BOUTIQUE</h2><div class="gold-line"></div>
+        <p>Una selección curada de las mejores marcas de ropa deportiva y casual para la mujer activa y elegante. Funcionalidad, calidad y estilo en un solo lugar.</p>
+        <ul class="svc-features">
+          <li>Ropa deportiva premium: Lululemon, Alo Yoga, colección exclusiva ALMA</li>
+          <li>Colección casual y athleisure de temporada</li>
+          <li>Accesorios deportivos y lifestyle curados</li>
+          <li>Prendas de baño y resort wear</li>
+          <li>Asesoría de imagen personalizada sin costo</li>
+          <li>Descuentos exclusivos del 15–20% para miembras</li>
+        </ul>
+        <div class="svc-schedule"><strong>Horario:</strong> Lun–Sáb 9am–9pm &nbsp;|&nbsp; Dom 10am–6pm</div>
+        <a href="#tienda" class="btn-primary btn-sm" data-page="tienda">VER TIENDA EN LÍNEA</a>
+      </div>
+    </div>
+
+  </div>
+</div><!-- /page-servicios -->
+
+<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  TIENDA  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
+<div class="page hidden" id="page-tienda">
+
+  <div class="page-hero">
+    <div class="page-hero-bg">
+      <img src="img/heroTienda.png" alt="Tienda ALMA">
+    </div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <span class="page-hero-eyebrow">Tienda ALMA</span>
+      <h1 class="page-hero-title">PRODUCTOS QUE<br>TE ACOMPAÑAN</h1>
+      <p class="page-hero-desc">Selección curada para tu bienestar y belleza</p>
+    </div>
+  </div>
+
+  <div class="container section-pad">
+    <div class="shop-filters" id="shopFilters">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="accesorios">Accesorios</button>
+      <button class="filter-btn" data-filter="ropa">Ropa</button>
+      <button class="filter-btn" data-filter="bienestar">Bienestar</button>
+      <button class="filter-btn" data-filter="alma">Colección ALMA</button>
+    </div>
+    <div class="products-grid" id="productsGrid"></div>
+  </div>
+</div><!-- /page-tienda -->
+
+<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  MEMBRESÍAS  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
+<div class="page hidden" id="page-membresias">
+
+  <div class="page-hero">
+    <div class="page-hero-bg">
+      <img src="img/heroMembresias.png" alt="Membresías ALMA">
+    </div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <span class="page-hero-eyebrow">Planes</span>
+      <h1 class="page-hero-title">MEMBRESÍAS</h1>
+      <p class="page-hero-desc">Diseñadas para adaptarse a tu estilo de vida</p>
+    </div>
+  </div>
+
+  <div class="container section-pad">
+    <div style="text-align:center;max-width:580px;margin:0 auto 3rem;">
+      <span class="section-label">Elige tu plan</span>
+      <h2 class="section-title-lg">MEMBRESÍAS</h2>
+      <span class="script-sub">que se adaptan a ti</span>
+      <p style="font-size:.88rem;color:var(--txt-md);margin-top:.8rem;">Sin contratos de permanencia. Cancela cuando quieras.</p>
+    </div>
+
+    <div class="mem-plans">
+      <div class="plan-card">
+        <h2 class="plan-name">BÁSICA</h2>
+        <p class="plan-tagline">Para comenzar tu transformación</p>
+        <div class="plan-price-box">
+          <div style="font-size:.68rem;font-weight:600;letter-spacing:.1em;color:var(--txt-lt);">DESDE</div>
+          <div class="plan-price">$79<span class="plan-period">/mes</span></div>
+        </div>
+        <ul class="plan-features">
+          <li>Acceso al Gym (Lun–Vie)</li>
+          <li>Clases de Pilates Mat (4/mes)</li>
+          <li>Uso de vestuarios premium</li>
+          <li>Descuento 10% en Boutique</li>
+          <li>App ALMA para reservas</li>
+          <li style="opacity:.4;text-decoration:line-through;">Spa &amp; tratamientos</li>
+          <li style="opacity:.4;text-decoration:line-through;">Clases ilimitadas</li>
+        </ul>
+        <button class="btn-primary plan-cta" id="btnPlanBasica">ELEGIR BÁSICA</button>
+      </div>
+
+      <div class="plan-card featured">
+        <div class="plan-badge">MÁS ELEGIDO</div>
+        <h2 class="plan-name">PREMIUM</h2>
+        <p class="plan-tagline">La experiencia ALMA completa</p>
+        <div class="plan-price-box">
+          <div style="font-size:.68rem;font-weight:600;letter-spacing:.1em;color:rgba(255,255,255,.55);">DESDE</div>
+          <div class="plan-price">$129<span class="plan-period">/mes</span></div>
+        </div>
+        <ul class="plan-features">
+          <li>Acceso al Gym 7 días</li>
+          <li>Pilates Reformer ilimitado</li>
+          <li>Spa básico (2 sesiones/mes)</li>
+          <li>Descuento 15% en Boutique</li>
+          <li>Prioridad de reservas</li>
+          <li>1 servicio de cabello/mes</li>
+          <li>Invitada gratis 1 vez/mes</li>
+        </ul>
+        <button class="btn-primary plan-cta" id="btnPlanPremium"
+          style="background:#fff;color:var(--gold-dk);box-shadow:none;">
+          ELEGIR PREMIUM
+        </button>
+      </div>
+
+      <div class="plan-card">
+        <h2 class="plan-name">VIP</h2>
+        <p class="plan-tagline">Lujo y exclusividad sin límites</p>
+        <div class="plan-price-box">
+          <div style="font-size:.68rem;font-weight:600;letter-spacing:.1em;color:var(--txt-lt);">DESDE</div>
+          <div class="plan-price">$199<span class="plan-period">/mes</span></div>
+        </div>
+        <ul class="plan-features">
+          <li>Acceso ilimitado a TODO</li>
+          <li>Pilates Reformer + sesiones privadas</li>
+          <li>Spa completo sin límite</li>
+          <li>Descuento 20% en Boutique y Tienda</li>
+          <li>Cabello &amp; uñas mensuales incluidos</li>
+          <li>Casillero personal permanente</li>
+          <li>Eventos VIP exclusivos</li>
+        </ul>
+        <button class="btn-primary plan-cta" id="btnPlanVip">ELEGIR VIP</button>
+      </div>
+    </div>
+
+    <div style="background:var(--gold-pale);border-radius:12px;padding:1.8rem;text-align:center;margin:2rem 0;">
+      <p style="font-size:.84rem;color:var(--txt-md);line-height:1.75;">
+        ✦ Todos los planes incluyen: app ALMA, WiFi y agua infusionada ilimitada.<br>
+        ✦ Sin contrato de permanencia. Cancela o cambia de plan en cualquier momento.<br>
+        ✦ <strong style="color:var(--gold-dk);">20% de descuento</strong> el primer mes para nuevas miembras.
+      </p>
+    </div>
+
+    <h2 class="section-title" style="text-align:center;margin-top:4rem;">PREGUNTAS FRECUENTES</h2>
+    <div class="gold-line gold-line-c"></div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">¿Puedo cancelar mi membresía en cualquier momento? <span class="faq-arrow">+</span></div>
+        <div class="faq-a">Sí, no exigimos contratos de permanencia. Puedes cancelar o pausar tu membresía enviando un correo a info@alma.miami con 15 días de anticipación.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">¿Puedo cambiar de plan? <span class="faq-arrow">+</span></div>
+        <div class="faq-a">Absolutamente. Puedes hacer upgrade o downgrade en cualquier momento. El cambio se aplica en el próximo ciclo de facturación.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">¿Hay un período de prueba gratuito? <span class="faq-arrow">+</span></div>
+        <div class="faq-a">Ofrecemos una visita de cortesía completamente gratuita para que conozcas nuestras instalaciones antes de comprometerte.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">¿Las clases de Pilates Reformer están incluidas? <span class="faq-arrow">+</span></div>
+        <div class="faq-a">Las clases de Pilates Reformer están incluidas en los planes Premium y VIP (ilimitadas). En el plan Básico tienes 4 clases de Pilates Mat por mes.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">¿Cómo funciona la facturación? <span class="faq-arrow">+</span></div>
+        <div class="faq-a">La membresía se cobra mensualmente de forma automática. Recibirás un resumen por correo antes de cada cobro. Aceptamos todas las tarjetas principales.</div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:4rem;">
+      <span class="section-label">¿Tienes dudas?</span>
+      <h2 class="section-title" style="text-align:center;margin-bottom:.5rem;">Visítanos sin compromisos</h2>
+      <p style="font-size:.88rem;color:var(--txt-md);margin-bottom:1.5rem;">Tu primera visita es completamente gratis.</p>
+      <button class="btn-primary" id="btnAgendaMem">AGENDA MI VISITA GRATUITA</button>
+    </div>
+  </div>
+</div><!-- /page-membresias -->
+
+<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  CONTACTO  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
+<div class="page hidden" id="page-contacto">
+
+  <div class="page-hero">
+    <div class="page-hero-bg">
+      <img src="img/heroNosotros.png" alt="Recepción ALMA">
+    </div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <span class="page-hero-eyebrow">Estamos aquí para ti</span>
+      <h1 class="page-hero-title">CONTACTO</h1>
+      <p class="page-hero-desc">Nos encantaría escucharte</p>
+    </div>
+  </div>
+
+  <div class="container section-pad">
+    <div class="contact-grid">
+      <div>
+        <h2 class="section-title">ENVÍANOS UN MENSAJE</h2>
+        <div class="gold-line"></div>
+        <form id="contactForm" style="margin-top:1.5rem;">
+          <div class="form-row">
+            <div class="form-group"><label>NOMBRE</label><input type="text" name="nombre" placeholder="Tu nombre completo" required></div>
+            <div class="form-group"><label>APELLIDO</label><input type="text" name="apellido" placeholder="Tu apellido"></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>CORREO ELECTRÓNICO</label><input type="email" name="email" placeholder="correo@ejemplo.com" required></div>
+            <div class="form-group"><label>TELÉFONO</label><input type="tel" name="telefono" placeholder="(305) 000-0000"></div>
+          </div>
+          <div class="form-group">
+            <label>SERVICIO DE INTERÉS</label>
+            <select name="servicio">
+              <option value="">Selecciona un servicio</option>
+              <option>Gym / Fitness</option><option>Pilates</option>
+              <option>Spa &amp; Bienestar</option><option>Arreglo de Cabello</option>
+              <option>Arreglo de Uñas</option><option>Boutique &amp; Tienda</option>
+              <option>Membresías</option><option>Información general</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>MENSAJE</label>
+            <textarea name="mensaje" placeholder="¿En qué podemos ayudarte?" rows="5"></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">ENVIAR MENSAJE</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div style="font-size:3rem;color:var(--gold);">✦</div>
+          <h3>¡Mensaje Recibido!</h3>
+          <p>Nuestro equipo te responderá en menos de 24 horas.</p>
+          <button class="btn-outline" onclick="document.getElementById('formSuccess').classList.remove('visible');document.getElementById('contactForm').style.display='block';">ENVIAR OTRO MENSAJE</button>
+        </div>
+      </div>
+
+      <div>
+        <div class="contact-info-card">
+          <h3>INFORMACIÓN DE CONTACTO</h3>
+          <div class="info-item">
+            <div class="info-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="info-label">Dirección</div><div class="info-val">1234 Brickell Avenue, Suite 100<br>Miami, FL 33131</div></div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 012 4.18 2 2 0 013.09.18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></div>
+            <div><div class="info-label">Teléfono</div><div class="info-val">(305) 123-4567</div></div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div><div class="info-label">Email</div><div class="info-val">info@alma.miami</div></div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div><div class="info-label">Horario</div><div class="info-val">Lun–Vie: 5:30am – 10:00pm<br>Sábado: 6:00am – 8:00pm<br>Domingo: 7:00am – 6:00pm</div></div>
+          </div>
+          <div class="info-item" style="border:none;">
+            <div class="info-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div>
+            <div><div class="info-label">Instagram</div><div class="info-val">@alma.miami</div></div>
+          </div>
+          <div class="social-links">
+            <a class="social-link" href="#" title="Instagram">IG</a>
+            <a class="social-link" href="#" title="Facebook">FB</a>
+            <a class="social-link" href="#" title="TikTok">TK</a>
+            <a class="social-link" href="#" title="YouTube">YT</a>
+          </div>
+        </div>
+        <div class="map-ph">📍 MAPA — 1234 Brickell Ave, Miami FL</div>
+        <div style="margin-top:1.4rem;">
+          <button class="btn-primary" id="btnAgendaContacto" style="width:100%;justify-content:center;">AGENDA TU VISITA GRATUITA</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- /page-contacto -->
+
+</div><!-- /app-pages -->
+
+<!-- ════════════════════════════════════
+     FOOTER
+════════════════════════════════════ -->
+<footer>
+  <!-- Feature strip -->
+  <div class="feature-bar" style="border-top:1px solid rgba(255,255,255,.06);">
+    <div class="feature-item">
+      <div class="feature-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg></div>
+      <h3>EXCLUSIVO<br>PARA MUJERES</h3>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2C7.5 2 5 6 5 9c0 5 4 8 7 11 3-3 7-6 7-11 0-3-2.5-7-7-7z"/><path d="M12 6v6M9.5 9h5"/></svg></div>
+      <h3>BIENESTAR<br>INTEGRAL</h3>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2l2 6.2h6.5l-5.2 3.8 2 6.2L12 14.3l-5.3 3.9 2-6.2L3.5 8.2H10z"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="9" y1="22" x2="15" y2="22"/></svg></div>
+      <h3>BELLEZA<br>Y CONFIANZA</h3>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+      <h3>CONECTA CONTIGO<br>SÉ TU MEJOR VERSIÓN</h3>
+    </div>
+  </div>
+
+  <div class="footer-top">
+    <div class="footer-inner">
+      <div class="footer-col-brand">
+        <img src="img/logoSinFondoColorresGrisLogo_TextoBlanco.png" alt="ALMA" class="footer-logo">
+        <p>Un espacio exclusivo para mujeres donde el bienestar, la belleza y el crecimiento personal se encuentran. Miami, Florida.</p>
+        <div class="footer-social" style="margin-top:1.2rem;">
+          <a href="#" title="Instagram">IG</a>
+          <a href="#" title="Facebook">FB</a>
+          <a href="#" title="TikTok">TK</a>
+          <a href="#" title="YouTube">YT</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>NAVEGACIÓN</h4>
+        <ul>
+          <li><a href="#inicio" data-page="inicio">Inicio</a></li>
+          <li><a href="#nosotros" data-page="nosotros">Nosotros</a></li>
+          <li><a href="#servicios" data-page="servicios">Servicios</a></li>
+          <li><a href="#tienda" data-page="tienda">Tienda</a></li>
+          <li><a href="#membresias" data-page="membresias">Membresías</a></li>
+          <li><a href="#contacto" data-page="contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>SERVICIOS</h4>
+        <ul>
+          <li><a href="#servicios" data-page="servicios">Gym</a></li>
+          <li><a href="#servicios" data-page="servicios">Pilates</a></li>
+          <li><a href="#servicios" data-page="servicios">Spa</a></li>
+          <li><a href="#servicios" data-page="servicios">Arreglo de Cabello</a></li>
+          <li><a href="#servicios" data-page="servicios">Arreglo de Uñas</a></li>
+          <li><a href="#servicios" data-page="servicios">Boutique</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>CONTACTO</h4>
+        <div class="footer-contact-row">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          1234 Brickell Ave, Suite 100<br>Miami, FL 33131
+        </div>
+        <div class="footer-contact-row">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 012 4.18 2 2 0 013.09.18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          (305) 123-4567
+        </div>
+        <div class="footer-contact-row">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          info@alma.miami
+        </div>
+        <div class="footer-contact-row">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          @alma.miami
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <span>© 2024 ALMA. Todos los derechos reservados.</span>
+        <div class="footer-social">
+          <a href="#" title="Instagram">IG</a>
+          <a href="#" title="Facebook">FB</a>
+          <a href="#" title="TikTok">TK</a>
+        </div>
+        <span>Miami, Florida</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════
+     CALENDAR MODAL
+════════════════════════════════════ -->
+<div class="modal-overlay" id="calendarModal">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2>AGENDA TU VISITA</h2>
+      <span class="modal-close" id="modalClose">✕</span>
+    </div>
+    <div class="steps-bar">
+      <div class="step-node active" data-step="1"><div class="step-num">1</div><span>Fecha</span></div>
+      <div class="step-connector"></div>
+      <div class="step-node" data-step="2"><div class="step-num">2</div><span>Servicio &amp; Hora</span></div>
+      <div class="step-connector"></div>
+      <div class="step-node" data-step="3"><div class="step-num">3</div><span>Tus Datos</span></div>
+      <div class="step-connector"></div>
+      <div class="step-node" data-step="4"><div class="step-num">4</div><span>Confirmación</span></div>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-foot">
+      <button class="btn-outline btn-sm" id="calBtnBack" style="opacity:0;pointer-events:none;">← ATRÁS</button>
+      <button class="btn-primary btn-sm" id="calBtnNext">CONTINUAR →</button>
+    </div>
+  </div>
+</div>
+
+<!-- CART SIDEBAR -->
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h3>MI CARRITO</h3>
+    <span class="cart-close" id="cartClose">✕</span>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty" id="cartEmpty">Tu carrito está vacío.</div>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>TOTAL</span><span id="cartTotal">$0.00</span></div>
+    <button class="btn-primary" style="width:100%;justify-content:center;" id="btnCheckout">PROCEDER AL PAGO</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <span class="toast-icon">✦</span>
+  <span id="toastMsg"></span>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
